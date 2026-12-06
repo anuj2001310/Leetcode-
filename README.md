@@ -254,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-maximum-matrix-sum](https://github.com/anuj2001310/Leetcode-/tree/master/2089-maximum-matrix-sum) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/anuj2001310/Leetcode-/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/anuj2001310/Leetcode-/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2097-valid-arrangement-of-pairs](https://github.com/anuj2001310/Leetcode-/tree/master/2097-valid-arrangement-of-pairs) |
 | [2107-find-unique-binary-string](https://github.com/anuj2001310/Leetcode-/tree/master/2107-find-unique-binary-string) |
 | [2110-number-of-smooth-descent-periods-of-a-stock](https://github.com/anuj2001310/Leetcode-/tree/master/2110-number-of-smooth-descent-periods-of-a-stock) |
 | [2113-find-the-kth-largest-integer-in-the-array](https://github.com/anuj2001310/Leetcode-/tree/master/2113-find-the-kth-largest-integer-in-the-array) |
@@ -2208,6 +2209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1970-last-day-where-you-can-still-cross](https://github.com/anuj2001310/Leetcode-/tree/master/1970-last-day-where-you-can-still-cross) |
 | [1992-find-all-groups-of-farmland](https://github.com/anuj2001310/Leetcode-/tree/master/1992-find-all-groups-of-farmland) |
 | [2092-find-all-people-with-secret](https://github.com/anuj2001310/Leetcode-/tree/master/2092-find-all-people-with-secret) |
+| [2097-valid-arrangement-of-pairs](https://github.com/anuj2001310/Leetcode-/tree/master/2097-valid-arrangement-of-pairs) |
 | [2201-valid-arrangement-of-pairs](https://github.com/anuj2001310/Leetcode-/tree/master/2201-valid-arrangement-of-pairs) |
 | [2246-maximum-employees-to-be-invited-to-a-meeting](https://github.com/anuj2001310/Leetcode-/tree/master/2246-maximum-employees-to-be-invited-to-a-meeting) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/anuj2001310/Leetcode-/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -2825,6 +2827,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Eulerian Circuit
 |  |
 | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/anuj2001310/Leetcode-/tree/master/2097-valid-arrangement-of-pairs) |
 | [2201-valid-arrangement-of-pairs](https://github.com/anuj2001310/Leetcode-/tree/master/2201-valid-arrangement-of-pairs) |
 ## Ordered Set
 |  |
@@ -3056,6 +3059,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0631-design-excel-sum-formula](https://github.com/anuj2001310/Leetcode-/tree/master/0631-design-excel-sum-formula) |
 | [0841-keys-and-rooms](https://github.com/anuj2001310/Leetcode-/tree/master/0841-keys-and-rooms) |
 | [2076-process-restricted-friend-requests](https://github.com/anuj2001310/Leetcode-/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/anuj2001310/Leetcode-/tree/master/2097-valid-arrangement-of-pairs) |
 | [2685-count-the-number-of-complete-components](https://github.com/anuj2001310/Leetcode-/tree/master/2685-count-the-number-of-complete-components) |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/anuj2001310/Leetcode-/tree/master/2976-minimum-cost-to-convert-string-i) |
 | [2977-minimum-cost-to-convert-string-ii](https://github.com/anuj2001310/Leetcode-/tree/master/2977-minimum-cost-to-convert-string-ii) |
@@ -3166,4 +3170,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/anuj2001310/Leetcode-/tree/master/1201-ugly-number-iii) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/anuj2001310/Leetcode-/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/anuj2001310/Leetcode-/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
