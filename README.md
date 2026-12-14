@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/anuj2001310/Leetcode-/tree/master/0039-combination-sum) |
 | [0047-permutations-ii](https://github.com/anuj2001310/Leetcode-/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/anuj2001310/Leetcode-/tree/master/0048-rotate-image) |
+| [0051-n-queens](https://github.com/anuj2001310/Leetcode-/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/anuj2001310/Leetcode-/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/anuj2001310/Leetcode-/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/anuj2001310/Leetcode-/tree/master/0056-merge-intervals) |
@@ -1682,6 +1683,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/anuj2001310/Leetcode-/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/anuj2001310/Leetcode-/tree/master/0039-combination-sum) |
 | [0047-permutations-ii](https://github.com/anuj2001310/Leetcode-/tree/master/0047-permutations-ii) |
+| [0051-n-queens](https://github.com/anuj2001310/Leetcode-/tree/master/0051-n-queens) |
 | [0113-path-sum-ii](https://github.com/anuj2001310/Leetcode-/tree/master/0113-path-sum-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/anuj2001310/Leetcode-/tree/master/0301-remove-invalid-parentheses) |
 | [0401-binary-watch](https://github.com/anuj2001310/Leetcode-/tree/master/0401-binary-watch) |
@@ -3202,4 +3204,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/anuj2001310/Leetcode-/tree/master/2097-valid-arrangement-of-pairs) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/anuj2001310/Leetcode-/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
