@@ -1,44 +1,27 @@
-typedef pair<int, int> pii;
+using pii = pair<int, int>;
 using vi = vector<int>;
 using vvi = vector<vi>;
-using vb = vector<bool>;
-using vvb = vector<vb>;
-#define rep(a, b, c, d) for (int a = b; a < c; a += d)
-
 class Solution {
-    vvi dirs = {{-1, 0}, {0, 1}, {1, 0}, {0, -1}};
-    void dfs(int r, int c, vvb& vis, vvi& land, int& lr, int& lc, int n,
-             int m) {
-        if (r < 0 || c < 0 || r >= n || c >= m || vis[r][c] || land[r][c] == 0)
-            return;
-
-        lr = fmax(lr, r);
-        lc = fmax(lc, c);
-
-        vis[r][c] = true;
-        rep(k, 0, 4, 1) {
-            auto nr = r + dirs[k][0];
-            auto nc = c + dirs[k][1];
-            dfs(nr, nc, vis, land, lr, lc, n, m);
-        }
-
-        return;
-    }
-
 public:
     vector<vector<int>> findFarmland(vector<vector<int>>& land) {
-        int n = size(land);
-        int m = size(land[0]);
+        int n = land.size(), m = land[0].size();
+        vector<vector<int>> ans;
+        function<pii(int, int)> dfs = [&](int x, int y) -> pii {
+            if (x >= n || y >= m || land[x][y] == 0)
+                return make_pair(0, 0);
+            land[x][y] = 0;
+            pii top = dfs(x + 1, y);
+            pii bottom = dfs(x, y + 1);
+            int r = max({top.first, bottom.first, x});
+            int c = max({top.second, bottom.second, y});
 
-        vvb vis(n, vb(m, false));
-        vvi ans;
-        rep(r, 0, n, 1) {
-            rep(c, 0, m, 1) {
-                if (!vis[r][c] && land[r][c] == 1) {
-                    int lr = r, lc = c;
-                    dfs(r, c, vis, land, lr, lc, n, m);
-                    vi temp = {r, c, lr, lc};
-                    ans.push_back(temp);
+            return make_pair(r, c);
+        };
+        for (int i = 0; i < n; ++i) {
+            for (int j = 0; j < m; ++j) {
+                if (land[i][j] == 1) {
+                    pii p = dfs(i, j);
+                    ans.push_back({i, j, p.first, p.second});
                 }
             }
         }
