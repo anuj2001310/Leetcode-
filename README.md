@@ -1526,6 +1526,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0166-fraction-to-recurring-decimal](https://github.com/anuj2001310/Leetcode-/tree/master/0166-fraction-to-recurring-decimal) |
 | [0231-power-of-two](https://github.com/anuj2001310/Leetcode-/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/anuj2001310/Leetcode-/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/anuj2001310/Leetcode-/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/anuj2001310/Leetcode-/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/anuj2001310/Leetcode-/tree/master/0342-power-of-four) |
 | [0356-line-reflection](https://github.com/anuj2001310/Leetcode-/tree/master/0356-line-reflection) |
@@ -2948,6 +2949,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/anuj2001310/Leetcode-/tree/master/0319-bulb-switcher) |
 | [2481-strictly-palindromic-number](https://github.com/anuj2001310/Leetcode-/tree/master/2481-strictly-palindromic-number) |
 | [2503-longest-subarray-with-maximum-bitwise-and](https://github.com/anuj2001310/Leetcode-/tree/master/2503-longest-subarray-with-maximum-bitwise-and) |
 | [2533-bitwise-xor-of-all-pairings](https://github.com/anuj2001310/Leetcode-/tree/master/2533-bitwise-xor-of-all-pairings) |
