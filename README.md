@@ -809,6 +809,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/anuj2001310/Leetcode-/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0658-find-k-closest-elements](https://github.com/anuj2001310/Leetcode-/tree/master/0658-find-k-closest-elements) |
 | [0692-top-k-frequent-words](https://github.com/anuj2001310/Leetcode-/tree/master/0692-top-k-frequent-words) |
+| [0743-network-delay-time](https://github.com/anuj2001310/Leetcode-/tree/master/0743-network-delay-time) |
 | [0767-reorganize-string](https://github.com/anuj2001310/Leetcode-/tree/master/0767-reorganize-string) |
 | [0794-swim-in-rising-water](https://github.com/anuj2001310/Leetcode-/tree/master/0794-swim-in-rising-water) |
 | [0892-shortest-subarray-with-sum-at-least-k](https://github.com/anuj2001310/Leetcode-/tree/master/0892-shortest-subarray-with-sum-at-least-k) |
@@ -2053,6 +2054,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/anuj2001310/Leetcode-/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/anuj2001310/Leetcode-/tree/master/0733-flood-fill) |
 | [0742-closest-leaf-in-a-binary-tree](https://github.com/anuj2001310/Leetcode-/tree/master/0742-closest-leaf-in-a-binary-tree) |
+| [0743-network-delay-time](https://github.com/anuj2001310/Leetcode-/tree/master/0743-network-delay-time) |
 | [0764-n-ary-tree-level-order-traversal](https://github.com/anuj2001310/Leetcode-/tree/master/0764-n-ary-tree-level-order-traversal) |
 | [0774-maximum-depth-of-n-ary-tree](https://github.com/anuj2001310/Leetcode-/tree/master/0774-maximum-depth-of-n-ary-tree) |
 | [0787-sliding-puzzle](https://github.com/anuj2001310/Leetcode-/tree/master/0787-sliding-puzzle) |
@@ -2213,6 +2215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/anuj2001310/Leetcode-/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/anuj2001310/Leetcode-/tree/master/0733-flood-fill) |
 | [0742-closest-leaf-in-a-binary-tree](https://github.com/anuj2001310/Leetcode-/tree/master/0742-closest-leaf-in-a-binary-tree) |
+| [0743-network-delay-time](https://github.com/anuj2001310/Leetcode-/tree/master/0743-network-delay-time) |
 | [0774-maximum-depth-of-n-ary-tree](https://github.com/anuj2001310/Leetcode-/tree/master/0774-maximum-depth-of-n-ary-tree) |
 | [0776-n-ary-tree-postorder-traversal](https://github.com/anuj2001310/Leetcode-/tree/master/0776-n-ary-tree-postorder-traversal) |
 | [0794-swim-in-rising-water](https://github.com/anuj2001310/Leetcode-/tree/master/0794-swim-in-rising-water) |
@@ -2867,6 +2870,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0499-the-maze-iii](https://github.com/anuj2001310/Leetcode-/tree/master/0499-the-maze-iii) |
 | [0505-the-maze-ii](https://github.com/anuj2001310/Leetcode-/tree/master/0505-the-maze-ii) |
+| [0743-network-delay-time](https://github.com/anuj2001310/Leetcode-/tree/master/0743-network-delay-time) |
 | [1485-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/anuj2001310/Leetcode-/tree/master/1485-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
 | [2090-number-of-ways-to-arrive-at-destination](https://github.com/anuj2001310/Leetcode-/tree/master/2090-number-of-ways-to-arrive-at-destination) |
 | [2375-minimum-obstacle-removal-to-reach-corner](https://github.com/anuj2001310/Leetcode-/tree/master/2375-minimum-obstacle-removal-to-reach-corner) |
@@ -3113,6 +3117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0499-the-maze-iii](https://github.com/anuj2001310/Leetcode-/tree/master/0499-the-maze-iii) |
 | [0505-the-maze-ii](https://github.com/anuj2001310/Leetcode-/tree/master/0505-the-maze-ii) |
 | [0631-design-excel-sum-formula](https://github.com/anuj2001310/Leetcode-/tree/master/0631-design-excel-sum-formula) |
+| [0743-network-delay-time](https://github.com/anuj2001310/Leetcode-/tree/master/0743-network-delay-time) |
 | [0841-keys-and-rooms](https://github.com/anuj2001310/Leetcode-/tree/master/0841-keys-and-rooms) |
 | [2076-process-restricted-friend-requests](https://github.com/anuj2001310/Leetcode-/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/anuj2001310/Leetcode-/tree/master/2097-valid-arrangement-of-pairs) |
@@ -3238,4 +3243,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/anuj2001310/Leetcode-/tree/master/0051-n-queens) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/anuj2001310/Leetcode-/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
