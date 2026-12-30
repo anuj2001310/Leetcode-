@@ -75,19 +75,16 @@ public:
 
         int left = 0;
         int right = 2 * n;
-        int ans = 0;
 
         while (left <= right) {
             int mid = left + (right - left) / 2;
 
-            if (canReach(mid)) {
-                ans = mid;
+            if (canReach(mid))
                 left = mid + 1;
-            } else {
+            else
                 right = mid - 1;
-            }
         }
 
-        return ans;
+        return right;
     }
 };
