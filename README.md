@@ -2569,6 +2569,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/anuj2001310/Leetcode-/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/anuj2001310/Leetcode-/tree/master/0268-missing-number) |
 | [0270-closest-binary-search-tree-value](https://github.com/anuj2001310/Leetcode-/tree/master/0270-closest-binary-search-tree-value) |
+| [0278-first-bad-version](https://github.com/anuj2001310/Leetcode-/tree/master/0278-first-bad-version) |
 | [0362-design-hit-counter](https://github.com/anuj2001310/Leetcode-/tree/master/0362-design-hit-counter) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/anuj2001310/Leetcode-/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0540-single-element-in-a-sorted-array](https://github.com/anuj2001310/Leetcode-/tree/master/0540-single-element-in-a-sorted-array) |
@@ -3261,4 +3262,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0743-network-delay-time](https://github.com/anuj2001310/Leetcode-/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/anuj2001310/Leetcode-/tree/master/0778-swim-in-rising-water) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/anuj2001310/Leetcode-/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
